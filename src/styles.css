@@ -70,3 +70,15 @@
 }
 @keyframes heroCopyMobileIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 @media(max-width:800px){.hero-copy{animation:heroCopyMobileIn 1s .65s ease both}}
+/* Mobile hero: keep the portrait composition compact instead of stretching the stage to a full viewport. */
+@media(max-width:800px){
+  .hero{min-height:0;height:auto;padding-top:100px;padding-bottom:28px}
+  .hero-grid{inset:88px 6vw 0}
+  .portrait-stage{height:430px;min-height:430px;flex:none;margin:12px -6vw 0}
+  .hero-portrait{height:430px;bottom:0;max-width:none}
+  .portrait-halftone{height:72%;bottom:6%}
+  .hero-name{bottom:16%;font-size:clamp(56px,16vw,78px)}
+  .portrait-caption{bottom:25%}
+  .hero-copy{margin-top:18px}
+  .hero-footer{margin-top:32px}
+}
