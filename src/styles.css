@@ -82,3 +82,18 @@
   .hero-copy{margin-top:18px}
   .hero-footer{margin-top:32px}
 }
+@media(max-width:800px) and (max-height:850px){
+  .nav{top:10px;height:54px}
+  .hero{padding-top:86px}
+  .hero-grid{inset:78px 6vw 0}
+  .portrait-stage{height:360px;min-height:360px;margin-top:6px}
+  .hero-portrait{height:360px}
+  .portrait-halftone{height:70%;bottom:6%}
+  .hero-name{bottom:16%;font-size:clamp(52px,15.5vw,72px)}
+  .portrait-caption{bottom:24%}
+  .hero-copy{margin-top:8px}
+  .hero-copy p{font-size:13px;margin-bottom:16px}
+  .hero-actions{gap:8px}
+  .hero-actions button,.hero-actions button:last-child{padding:12px 14px}
+  .hero-footer{margin-top:22px}
+}
